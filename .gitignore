@@ -1,0 +1,4 @@
+*.mp4
+data/power/*.txt
+__pycache__/
+*.pyc
